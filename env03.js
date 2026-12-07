@@ -1,29 +1,17 @@
-$(function () {
-  $("#mia").on("click", function () {
-    $(#mia).css({
-      background-color: black,
-      "color": "white"
-    });
+function turnBlack(buttonId) {
+  if (buttonId=== "mia" || buttonId== "anthony" || buttonId === "gio"){
+    $("#" + buttonId).toggleClass("dark");
+  }
+}
 
-    $(this).text("Write your message about Mia here!");
-  });
-
-  $("#anthony").on("click", function () {
-    $(this).css({
-      "background-color": "black",
-      "color": "white"
-    });
-
-    $(this).text("Write your message about Anthony here!");
-  });
-
-  $("#gio").on("click", function () {
-    $(this).css({
-      "background-color": "black",
-      "color": "white"
-    });
-
-    $(this).text("Write your message about Gio here!");
-  });
+$(function(){
+$("#mia").on("click", function (){
+  turnBlack("mia");
 });
-
+$("#anthony").on("click", function (){
+  turnBlack("anthony")
+});
+$("#gio").on("click", function (){
+  turnBlack("gio")
+});
+});
